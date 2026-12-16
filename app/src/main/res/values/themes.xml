@@ -1,0 +1,8 @@
+<resources>
+    <color name="leaf">#32705C</color>
+    <style name="Breath" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F7F8F4</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
